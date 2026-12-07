@@ -1,0 +1,58 @@
+1. Quelle chaîne regarder pour chaque compétence ?
+
+
+
+Planning journalier
+
+
+
+Grammaire et conjugaison (Grammaire)
+- Les Tutos de Huito
+- ISpeakSpokeSpoken
+Temps, verbes irréguliers, prépositions, construction des phrases, questions et négations.
+
+Colonne Excel : F
+
+
+
+
+Vocabulaire et expressions (Vocabulaire)
+- Léa English
+- We Speak
+- ISpeakSpokeSpoken
+Nouveaux mots, expressions courantes, phrasal verbs et vocabulaire professionnel.
+
+Colonne Excel : G
+
+
+
+
+Compréhension orale — Listening
+- BBC Learning English
+- Learn English With TV Series
+- Chaînes humoristiques anglophones
+Comprendre les conversations, les accents et les anglophones qui parlent naturellement.
+
+Colonne Excel : H
+
+
+
+
+Expression orale — Speaking
+- English with Lucy
+- Conversation vocale avec ChatGPT
+- Répétition des phrases entendues à voix haute
+Prononciation, fluidité, conversation et expression de tes idées.
+
+Colonne Excel : I
+
+
+
+
+Compréhension et expression écrites — Reading & Writing
+- Lecture des transcriptions de BBC Learning English
+- Exercices avec Huito
+- Rédaction et correction de textes avec ChatGPT
+Comprendre des textes, rédiger des phrases, des messages et des e-mails.
+
+Colonne Excel : J
